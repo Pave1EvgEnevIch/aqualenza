@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AQUALENZA</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="header" id="header">
+      <div class="logo">
+        <img
+          src="./img/logo.png"
+          alt="Лого нашей компании AQUALENZA"
+          class="logo-img"
+        />
+      </div>
+      <div class="link-container">
+        <a href="#header" class="link-header">Главная</a>
+        <a href="#uslugi" class="link-header">Услуги</a>
+        <a href="#about" class="link-header">О нас</a>
+        <a href="#primer" class="link-header">Примеры работ</a>
+        <a href="#contact" class="link-header">Контакты</a>
+      </div>
+      <div class="text-header">
+        <p>Великий Новгород</p>
+        <div class="text-header-con">
+          <a href="tel:+7(923) 617-22-20" class="link-header-tel"
+            >+7(923) 617-22-20</a
+          >
+          <p>C 9:00 до 23:00</p>
+        </div>
+        <a href=""
+          ><img
+            src="./img/MAX.svg"
+            alt="Иконка мессенджера Макс"
+            class="icon-img"
+        /></a>
+        <a href=""
+          ><img
+            src="./img/telegram.svg"
+            alt="Иконка мессенджера Телеграм"
+            class="icon-img"
+        /></a>
+        <a href="#contact" class="btn-header">Оставить заявку</a>
+      </div>
+      <button class="burger" aria-label="Меню" aria-expanded="false">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+    </header>
+    <section class="price" id="price">
+      <div class="s-lev">
+        <div class="s-lev__map-cont">
+          <img src="./img/point-map.svg" alt="" class="point-img" />
+          <p>Великий Новгород</p>
+        </div>
+        <div class="s-lev__text-osnova">
+          <div class="cont-text1">
+            <h1 class="textzell">
+              Химчистка мягкой мебели<span class="textzel"><br />на дому</span>
+            </h1>
+          </div>
+          <div class="cont-text2">
+            <p>Почистим диван, кресло или матрас</p>
+            <p>у вас дома. Стоимость оценим по фото.</p>
+          </div>
+          <a href="#contact" class="btn-price">
+            Узнать стоимость
+            <img src="./img/btn-knopki-cart.svg" alt="" class="btn-card" />
+          </a>
+        </div>
+      </div>
+      <div class="s-prav">
+        <img src="./img/hero/hero.webp" alt="" class="img-hero" />
+      </div>
+    </section>
+    <section class="uslugi" id="uslugi">
+      <div class="uslugi-zag">
+        <h2>Услуги и цены</h2>
+        <p>Пример цен</p>
+      </div>
+      <div class="services-list">
+        <div class="service-card">
+          <img src="./img/services/sofa.webp" alt="" class="uslugi-img" />
+          <div class="cont-card">
+            <div class="card-text">
+              <h3 class="cart-uslugi">Диваны</h3>
+              <p class="cart-price">от 2 000₽</p>
+            </div>
+            <a href="#contact" class="link-uslugi"
+              ><img src="./img/strelka-card.svg" alt="" class="img-strelka"
+            /></a>
+          </div>
+        </div>
+        <div class="service-card">
+          <img src="./img/services/armchair.webp" alt="" class="uslugi-img" />
+          <div class="cont-card">
+            <div class="card-text">
+              <h3 class="cart-uslugi">Кресла</h3>
+              <p class="cart-price">от 900₽</p>
+            </div>
+            <a href="#contact" class="link-uslugi"
+              ><img src="./img/strelka-card.svg" alt="" class="img-strelka"
+            /></a>
+          </div>
+        </div>
+        <div class="service-card">
+          <img src="./img/services/mattress.webp" alt="" class="uslugi-img" />
+          <div class="cont-card">
+            <div class="card-text">
+              <h3 class="cart-uslugi">Матрасы</h3>
+              <p class="cart-price">от 1 500₽</p>
+            </div>
+            <a href="#contact" class="link-uslugi"
+              ><img src="./img/strelka-card.svg" alt="" class="img-strelka"
+            /></a>
+          </div>
+        </div>
+        <div class="service-card">
+          <img src="./img/services/chair.webp" alt="" class="uslugi-img" />
+          <div class="cont-card">
+            <div class="card-text">
+              <h3 class="cart-uslugi">Стулья</h3>
+              <p class="cart-price">от 400₽</p>
+            </div>
+            <a href="#contact" class="link-uslugi"
+              ><img src="./img/strelka-card.svg" alt="" class="img-strelka"
+            /></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="vibor" id="vibor">
+      <h2 class="vibor-zaglav">Почему выбирают нас</h2>
+      <div class="vibor-container">
+        <div class="vibor-card">
+          <img src="./img/icon-vibor/car.svg" alt="" class="img-vibor" />
+          <p>Выезд на дом</p>
+        </div>
+        <div class="vibor-card">
+          <img src="./img/icon-vibor/camera.svg" alt="" class="img-vibor" />
+          <p>Оценка по фото</p>
+        </div>
+        <div class="vibor-card">
+          <img src="./img/icon-vibor/layers.svg" alt="" class="img-vibor" />
+          <p>Уход по типу ткани</p>
+        </div>
+        <div class="vibor-card">
+          <img src="./img/icon-vibor/coins.svg" alt="" class="img-vibor" />
+          <p>Цена до начала работ</p>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div class="about-lev">
+        <img src="./img/about/cleaner.webp" alt="" class="about-img" />
+      </div>
+      <div class="about-prav">
+        <h2 class="about-zaglav">О нас</h2>
+        <div class="about-text">
+          <p>
+            AQUALENZA — выездная химчистка мягкой мебели в Великом Новгороде. Мы
+            помогаем вернуть свежесть диванам, креслам, матрасам и стульям.
+            Привозим профессиональное оборудование с собой, подбираем чистящие
+            средства с учётом особенностей обивки и рассказываем, как правильно
+            высушить мебель после чистки.
+          </p>
+        </div>
+        <a href="#contact" class="btn-price">
+          Связаться с нами
+          <img src="./img/btn-knopki-cart.svg" alt="" class="btn-card" />
+        </a>
+      </div>
+    </section>
+    <section class="work" id="work">
+      <div class="work-zaglav ">
+        <h2>Как мы работаем</h2>
+        <div class="work-cont">
+          <div class="krug-con">
+            <div class="krug"><span>01</span></div>
+            <p class="work-etap">Заявка</p>
+            <p class="work-opisanie">Присылаете фото мебели</p>
+          </div>
+          <div class="krug-con">
+            <div class="krug"><span>02</span></div>
+            <p class="work-etap">Расчёт</p>
+            <p class="work-opisanie">Согласуем стоимость</p>
+          </div>
+          <div class="krug-con">
+            <div class="krug"><span>03</span></div>
+            <p class="work-etap">Выезд</p>
+            <p class="work-opisanie">Выбираете удобное время</p>
+          </div>
+          <div class="krug-con">
+            <div class="krug"><span>04</span></div>
+            <p class="work-etap">Химчистка</p>
+            <p class="work-opisanie">Чистим мебель у вас дома</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="primer" id="primer">
+      <div class="primer-con">
+        <div class="primer-zaglav ">
+          <h2>Примеры работ</h2>
+          <p class="badge">Демонстрация</p>
+        </div>
+        <div class="container-photo">
+          <div class="primer-photo1">
+            <img
+              src="./img/portfolio/before-01.webp"
+              alt=""
+              class="primer-img"
+            />
+            <p class="do">До</p>
+          </div>
+          <div class="primer-photo2">
+            <img src="./img/portfolio/after-01.webp" alt="" class="primer-img" />
+            <p class="posle">После</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="otziv" id="otziv">
+      <div class="container-otziv">
+        <div class="otziv-zaglav ">
+          <h2>Отзывы</h2>
+          <span class="badge">Примеры для макета</span>
+        </div>
+
+        <div class="container-otziv-card">
+          <div class="otziv-card">
+            <div class="otziv-card-con">
+              <div class="otziv-card-icon">АС</div>
+              <div class="text-con-otziv">
+                <p class="otziv-name">Анна Смирнова</p>
+                <div class="cont-zvezdi">
+                  <p class="zvezdi">★★★★★</p>
+                  <p class="name-otziva-uslugi">· Химчистка дивана</p>
+                </div>
+              </div>
+            </div>
+            <p class="text-otziva">
+              Дома двое маленьких детей, поэтому диван пережил уже всё, начиная
+              от фломастеров и заканчивая пролитым соком. Думала, что некоторые
+              пятна уже ничем не вывести. Результат приятно удивил, теперь даже
+              жалко разрешать детям на нём есть.
+            </p>
+          </div>
+
+          <div class="otziv-card">
+            <div class="otziv-card-con">
+              <div class="otziv-card-icon">МК</div>
+              <div class="text-con-otziv">
+                <p class="otziv-name">Михаил Кузнецов</p>
+                <div class="cont-zvezdi">
+                  <p class="zvezdi">★★★★★</p>
+                  <p class="name-otziva-uslugi">· Химчистка матраса</p>
+                </div>
+              </div>
+            </div>
+            <p class="text-otziva">
+              Заказывал чистку матраса после переезда в съёмную квартиру.
+              Договорились на выходной день, мастер приехал вовремя. Отдельно
+              понравилось, что стоимость озвучили заранее и никаких доплат по
+              приезде не появилось.
+            </p>
+          </div>
+
+          <div class="otziv-card">
+            <div class="otziv-card-con">
+              <div class="otziv-card-icon">ЕВ</div>
+              <div class="text-con-otziv">
+                <p class="otziv-name">Екатерина Волкова</p>
+                <div class="cont-zvezdi">
+                  <p class="zvezdi">★★★★★</p>
+                  <p class="name-otziva-uslugi">· Химчистка кресла</p>
+                </div>
+              </div>
+            </div>
+            <p class="text-otziva">
+              У нас живёт золотистый ретривер, который считает кресло своей
+              собственностью. Шерсть ещё можно было убрать самостоятельно, а вот
+              с запахом никак не получалось справиться. После чистки стало
+              гораздо лучше.
+            </p>
+          </div>
+
+          <div class="otziv-card">
+            <div class="otziv-card-con">
+              <div class="otziv-card-icon">АМ</div>
+              <div class="text-con-otziv">
+                <p class="otziv-name">Александр Морозов</p>
+                <div class="cont-zvezdi">
+                  <p class="zvezdi">★★★★★</p>
+                  <p class="name-otziva-uslugi">· Химчистка стульев</p>
+                </div>
+              </div>
+            </div>
+            <p class="text-otziva">
+              Чистили шесть кухонных стульев со светлой обивкой. Уже собирались
+              покупать новые, но решили сначала попробовать химчистку. Хорошо,
+              что так сделали. Получилось значительно дешевле замены мебели.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="faq" id="faq">
+      <div class="faq-container">
+        <div class="faq-zaglav "><h2>Частые вопросы</h2></div>
+      
+
+      <div class="faq-card">
+        <div class="faq-textcon">
+          <h2 class="faq-texth2">
+            От чего зависит стоимость?
+            <button class="btn-faq">
+              <img src="./img/plus.svg" alt="" class="faq-img-plus" />
+              <img src="./img/minus.svg" alt="" class="faq-img-minus" />
+            </button>
+          </h2>
+<div class="faq-textpplav">
+          <p class="faq-textp">
+            Стоимость зависит от размера мебели, материала обивки, степени
+            загрязнения и наличия сложных пятен. Для предварительного расчёта
+            пришлите фотографию мебели.
+          </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-card">
+        <div class="faq-textcon">
+          <h2 class="faq-texth2">
+            Сколько сохнет диван?
+            <button class="btn-faq">
+              <img src="./img/plus.svg" alt="" class="faq-img-plus" />
+              <img src="./img/minus.svg" alt="" class="faq-img-minus" />
+            </button>
+          </h2>
+          <div class="faq-textpplav">
+          <p class="faq-textp">
+            В среднем высыхание занимает от 4 до 12 часов. Время зависит от
+            материала обивки, температуры и влажности воздуха в помещении.
+          </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-card">
+        <div class="faq-textcon">
+          <h2 class="faq-texth2">
+            Можно ли удалить старое пятно?
+            <button class="btn-faq">
+              <img src="./img/plus.svg" alt="" class="faq-img-plus" />
+              <img src="./img/minus.svg" alt="" class="faq-img-minus" />
+            </button>
+          </h2>
+<div class="faq-textpplav">
+          <p class="faq-textp">
+            Результат зависит от происхождения пятна, его давности и предыдущих
+            попыток самостоятельной очистки. Перед началом работы мастер оценит
+            состояние ткани.
+          </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-card">
+        <div class="faq-textcon">
+          <h2 class="faq-texth2">
+            Как подготовить мебель к чистке?
+            <button class="btn-faq">
+              <img src="./img/plus.svg" alt="" class="faq-img-plus" />
+              <img src="./img/minus.svg" alt="" class="faq-img-minus" />
+            </button>
+          </h2>
+<div class="faq-textpplav">
+          <p class="faq-textp">
+            Уберите личные вещи с мебели и обеспечьте свободный доступ к ней.
+            Для работы мастеру понадобится доступ к воде и электричеству.
+          </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-card">
+        <div class="faq-textcon">
+          <h2 class="faq-texth2">
+            Выезжаете ли вы за город?
+            <button class="btn-faq">
+              <img src="./img/plus.svg" alt="" class="faq-img-plus" />
+              <img src="./img/minus.svg" alt="" class="faq-img-minus" />
+            </button>
+          </h2>
+<div class="faq-textpplav">
+          <p class="faq-textp">
+            Да, возможность и стоимость выезда за пределы Великого Новгорода
+            согласовываются индивидуально.
+          </p>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="contact-container">
+        <div class="contact-lev">
+          <div class="text-contactlev">
+            <h2 class="text-contactlevh2">Узнать стоимость</h2>
+            <p class="text-contactlevp">
+              Пришлите фото мебели в мессенджер или оставьте номер для звонка.
+            </p>
+          </div>
+          <div class="con-img-contact">
+            <a href=""> <img src="./img/MAX.svg" alt="" class="icon-img" /></a>
+            <p class="messege-text">MAX</p>
+            <a href=""
+              ><img src="./img/telegram.svg" alt="" class="icon-img"
+            /></a>
+            <p class="messege-text">Telegram</p>
+          </div>
+        </div>
+        <div class="contact-prav">
+          <form class="inputcontact-con">
+            <input type="text" name="username" placeholder="Ваше имя" class="input-contact" required minlength="2" maxlength="30"  />
+            <span class="error-name"></span>
+            <input type="tel" name="phone" placeholder="Телефон" class="input-contact" required maxlength="18"/>
+            <span class="error-phone"></span>
+            <label class="label-checkbox">
+              <input type="checkbox" class="input-contact-checkbox" required />
+              <p class="text-checkbox">
+                Согласен на обработку персональных данных
+              </p>
+            </label>
+            <button class="contact-btn" type="submit">
+              Оставить заявку
+              <img src="./img/btn-knopki-cart.svg" alt="" class="btn-card" />
+            </button>
+            <p class="form-success" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container-footer">
+        <div class="container-top-footer">
+          <div class="logo">
+            <img src="./img/logo-footer.png" alt="" class="footer-logoimg" />
+            <p class="logotext">Великий Новгород</p>
+          </div>
+
+          <div class="nav-footer">
+            <h2>Навигация</h2>
+            <a href="#uslugi" class="link-footer">Услуги</a>
+            <a href="#about" class="link-footer">О нас</a>
+            <a href="#primer" class="link-footer">Примеры работ</a>
+          </div>
+          <div class="con-footer">
+            <h2>Контакты</h2>
+            <a href="tel:+7(923) 617-22-20" class="link-footer-tel"
+              >+7(923) 617-22-20</a
+            >
+            <p>Ежедневно с 9:00 до 23:00</p>
+            <div class="footer-img-messeg">
+              <img src="./img/MAX.svg" alt="" class="icon-img" />
+              <img src="./img/telegram.svg" alt="" class="icon-img" />
+            </div>
+          </div>
+        </div>
+        <div class="container-botton-footer">
+          <p>© AQUALENZA, 2026. Все права защищены.</p>
+          <a href="" class="link-footer">Политика конфиденциальности.</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

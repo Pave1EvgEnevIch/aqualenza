@@ -1,0 +1,1468 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background-color: #f2fbfc;
+  font-family: "Manrope", sans-serif;
+}
+
+.logo-img {
+  width: 220px;
+}
+.icon-img {
+  width: 30px;
+}
+.header {
+  display: flex;
+  padding: 25px 15px;
+  background-color: #c9eff0;
+  gap: 15px;
+  justify-content: space-around;
+  align-items: center;
+}
+.link-header {
+  text-decoration: none;
+  color: black;
+
+  font-size: 16px;
+  font-weight: 500;
+}
+.link-header:hover {
+  color: rgba(0, 0, 0, 0.801);
+}
+.link-container {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  font-weight: 500;
+  color: black;
+}
+
+.text-header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 25px;
+}
+.text-header p {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.link-header-tel {
+  text-decoration: none;
+  font-weight: 700;
+  color: #163a43;
+}
+.link-header-tel:hover {
+  color: #007c83;
+}
+.text-header-con p {
+  color: rgba(0, 0, 0, 0.747);
+  font-weight: 400;
+}
+.text-header-con {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.btn-header {
+  cursor: pointer;
+  border-radius: 12px;
+  border: none;
+  padding: 15px 15px;
+  text-align: center;
+  text-decoration: none;
+  color: #ffffff;
+  transition: 0.2s ease;
+  background-color: #007c83;
+}
+
+.price {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 1440px;
+  margin: 0 auto;
+  width: 100%;
+  gap: 60px;
+  padding-top: 100px;
+}
+.btn-header:hover {
+  background-color: #005f65;
+}
+.s-lev {
+  display: flex;
+  flex-direction: column;
+}
+.s-lev__text-osnova {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: flex-start;
+}
+.s-lev__map-cont {
+  display: flex;
+  gap: 15px;
+  font-size: 16px;
+
+  font-weight: 600;
+  align-items: center;
+}
+.textzell {
+  font-weight: 800;
+  font-size: 64px;
+  color: #163a43;
+}
+.textzel {
+  color: #007c83;
+  font-weight: 800;
+  font-size: 64px;
+}
+.cont-text1 {
+  max-width: 500px;
+}
+.cont-text2 {
+  font-size: 20px;
+  font-weight: 400;
+  color: #344f58;
+}
+
+.btn-price {
+  cursor: pointer;
+  border-radius: 12px;
+  border: none;
+  padding: 15px 15px;
+  text-align: center;
+  color: #ffffff;
+  transition: 0.2s ease;
+  background-color: #007c83;
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  gap: 5px;
+text-decoration: none;
+  justify-content: center;
+}
+.btn-price:hover {
+  background-color: #005f65;
+}
+
+.img-hero {
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+  aspect-ratio: 3/2;
+  width: 100%;
+}
+
+.btn-card {
+  width: 24px;
+}
+
+.uslugi {
+  padding-top: 100px;
+  display: flex;
+  max-width: 1440px;
+  gap: 50px;
+  margin: 0 auto;
+  background-color: #f2fbfc;
+  flex-direction: column;
+}
+.uslugi-zag {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.uslugi-zag h2 {
+  font-weight: 800;
+  font-size: 44px;
+  color: #163a43;
+}
+.uslugi-zag p {
+  color: rgba(0, 0, 0, 0.596);
+}
+.services-list {
+  display: flex;
+  gap: 24px;
+}
+
+.cart-uslugi {
+  font-size: 24px;
+  font-weight: 700;
+  color: #163a43;
+}
+.cart-price {
+  font-size: 18px;
+  font-weight: 500;
+  color: #45636a;
+}
+.service-card {
+  background-color: white;
+  border-radius: 16px;
+  border: 1px solid #dceeef;
+  overflow: hidden;
+}
+.cont-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px;
+}
+.card-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.uslugi-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 8/9;
+  object-fit: cover;
+  border-radius: 15px;
+}
+.link-uslugi {
+  width: 44px;
+  height: 44px;
+  background-color: #d6f5f5;
+  border-radius: 50%;
+  display: flex;
+  transition: 0.2s ease;
+  justify-content: center;
+  align-items: center;
+}
+.img-strelka {
+  width: 22px;
+}
+.link-uslugi:hover {
+  background-color: #9de5e6;
+}
+.vibor {
+  display: flex;
+  padding-top: 100px;
+  flex-direction: column;
+  max-width: 1440px;
+  margin: 0 auto;
+  gap: 40px;
+}
+.vibor-zaglav {
+  font-size: 44px;
+  font-weight: 800;
+  color: #163a43;
+  line-height: 1.2;
+}
+.vibor-container {
+  background-color: #d6f5f5;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+  padding: 40px;
+  gap: 15px;
+  border-radius: 24px;
+}
+.vibor-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 0 32px;
+  font-weight: 700;
+  font-size: 22px;
+  color: #163a43;
+  border-right: 1px solid #a8dfe1;
+}
+.vibor-card:last-child {
+  border-right: none;
+}
+.vibor-card p {
+  max-width: 150px;
+}
+.img-vibor {
+  width: 64px;
+}
+
+.about {
+  max-width: 1440px;
+  margin: 0 auto;
+  margin-top: 100px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px;
+  background-color: #d6f5f5;
+  border-radius: 24px;
+  align-items: center;
+  padding: 32px;
+}
+
+.about-img {
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+  aspect-ratio: 3/2;
+  width: 100%;
+}
+.about-zaglav {
+  font-size: 44px;
+  font-weight: 800;
+  color: #163a43;
+}
+.about-text {
+  font-size: 20px;
+  font-weight: 400;
+  color: #344f58;
+}
+.about-prav {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+.work {
+  padding-top: 100px;
+  margin: 0 auto;
+  max-width: 1440px;
+}
+.work-cont {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.work-zaglav {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.work-zaglav h2 {
+  font-size: 44px;
+  font-weight: 800;
+  color: #163a43;
+  line-height: 1.2;
+}
+.krug-con {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  position: relative;
+}
+.krug-con::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  background-color: #a8dfe1;
+  top: 49px;
+  left: calc(50% + 70px);
+  width: calc(100% - 140px);
+}
+.krug-con:last-child:after {
+  content: none;
+}
+.krug {
+  background-color: #d6f5f5;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #007c83;
+  height: 100px;
+  border-radius: 50%;
+  font-size: 36px;
+  font-weight: 800;
+}
+.work-etap {
+  font-size: 24px;
+  font-weight: 700;
+  color: #163a43;
+}
+.work-opisanie {
+  font-size: 18px;
+  font-weight: 400;
+  color: #344f58;
+  max-width: 200px;
+  line-height: 1.4;
+}
+.primer {
+  padding-top: 100px;
+  margin: 0 auto;
+  max-width: 1440px;
+}
+.primer-con {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.primer-zaglav {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.primer-zaglav h2 {
+  font-weight: 800;
+  font-size: 44px;
+  color: #163a43;
+}
+.badge {
+  align-items: center;
+  display: flex;
+  font-size: 16px;
+  font-weight: 700;
+  background-color: #d6f5f5;
+  color: #007c83;
+  padding: 8px 18px;
+  border-radius: 30px;
+  white-space: nowrap;
+}
+.container-photo {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.primer-photo1 {
+  position: relative;
+}
+.primer-photo2 {
+  position: relative;
+}
+.primer-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 20px;
+}
+.do {
+  background-color: #ffffff;
+  border-radius: 30px;
+  padding: 8px 24px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #163a43;
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+}
+.posle {
+  background-color: #ffffff;
+  border-radius: 30px;
+  padding: 8px 24px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #007c83;
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+}
+.otziv {
+  max-width: 1440px;
+  padding-top: 100px;
+  margin: 0 auto;
+}
+.container-otziv {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.otziv-zaglav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.otziv-zaglav h2 {
+  font-size: 44px;
+  font-weight: 800;
+  color: #163a43;
+  line-height: 1.2;
+}
+.container-otziv-card {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.otziv-card {
+  background-color: #ffffff;
+  border: 1px solid #dceeef;
+  border-radius: 20px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.otziv-card-con {
+  display: flex;
+  gap: 20px;
+}
+.otziv-card-icon {
+  background-color: #d6f5f5;
+  color: #007c83;
+  width: 64px;
+  height: 64px;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.text-con-otziv {
+  display: flex;
+  gap: 5px;
+  flex-direction: column;
+}
+.otziv-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #163a43;
+}
+.cont-zvezdi {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.zvezdi {
+  font-size: 20px;
+  color: #f5b942;
+}
+.name-otziva-uslugi {
+  font-weight: 500;
+  font-size: 14px;
+  color: #45636a;
+  text-align: center;
+}
+
+.text-otziva {
+  font-size: 17px;
+  font-weight: 400;
+  color: #344f58;
+}
+.faq {
+  max-width: 1100px;
+  padding-top: 100px;
+  margin: 0 auto;
+}
+.faq-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.faq-zaglav {
+  display: flex;
+  align-items: center;
+}
+.faq-zaglav h2 {
+  font-size: 44px;
+  font-weight: 800;
+  color: #163a43;
+  line-height: 1.2;
+  padding-bottom: 24px;
+}
+
+.faq-card {
+  background-color: #ffffff;
+  border: 1px solid #dceeef;
+  border-radius: 24px;
+
+  padding: 24px 32px;
+}
+
+.faq-card.active .faq-img-plus {
+  display: none;
+}
+.faq-card.active .faq-img-minus {
+  display: block;
+}
+.faq-textcon {
+  line-height: 1.5;
+}
+.faq-texth2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #163a43;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.faq-textp {
+  font-size: 18px;
+  color: #344f58;
+
+  overflow: hidden;
+  min-height: 0;
+}
+.faq-textpplav {
+  display: grid;
+  transition:
+    grid-template-rows 0.35s ease,
+    opacity 0.3s ease;
+  grid-template-rows: 0fr;
+  opacity: 0;
+}
+.faq-card.active .faq-textpplav {
+  display: grid;
+  grid-template-rows: 1fr;
+
+  opacity: 1;
+}
+
+.faq-img-plus {
+  width: 44px;
+  height: 44px;
+  background-color: #d6f5f5;
+  color: #007c83;
+  font-size: 28px;
+  border-radius: 50%;
+  display: block;
+}
+
+.faq-img-minus {
+  width: 44px;
+  height: 44px;
+  background-color: #d6f5f5;
+  color: #007c83;
+  font-size: 28px;
+  border-radius: 50%;
+  display: none;
+}
+
+.btn-faq {
+  background-color: #ffffff;
+  border: none;
+  cursor: pointer;
+}
+.contact {
+  max-width: 1440px;
+  margin: 100px auto 0;
+}
+.contact-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  background-color: #c9eff0;
+  gap: 60px;
+  align-items: center;
+  padding: 50px 80px;
+  border-radius: 24px;
+}
+.contact-lev {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 24px;
+  border-right: 1px solid #a8dfe1;
+}
+.text-contactlevh2 {
+  font-weight: 800;
+  font-size: 44px;
+  color: #163a43;
+}
+.text-contactlevp {
+  font-size: 20px;
+  font-weight: 400;
+  color: #344f58;
+  max-width: 380px;
+  line-height: 1.5;
+}
+.con-img-contact {
+  display: flex;
+  gap: 17px;
+  align-items: center;
+}
+.con-img-contact p {
+  color: #163a43;
+  font-size: 18px;
+  font-weight: 700;
+}
+.contact-prav {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 550px;
+  width: 100%;
+}
+.inputcontact-con {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+.input-contact {
+  height: 60px;
+  padding: 0 20px;
+  background-color: #ffffff;
+  border: 1px solid #a8dfe1;
+  border-radius: 12px;
+  font-size: 18px;
+  color: #163a43;
+  width: 100%;
+}
+.input-contact-checkbox {
+  width: 22px;
+  height: 22px;
+  padding: 0 20px;
+  background-color: #ffffff;
+  border: 1px solid #a8dfe1;
+  border-radius: 12px;
+  font-size: 18px;
+  accent-color: #007c83;
+}
+.label-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  color: #344f58;
+  cursor: pointer;
+}
+.contact-btn {
+  cursor: pointer;
+  border-radius: 12px;
+  border: none;
+  padding: 15px 15px;
+  text-align: center;
+  color: #ffffff;
+  transition: 0.2s ease;
+  background-color: #007c83;
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  gap: 5px;
+  width: 100%;
+  justify-content: center;
+}
+.link-contact {
+  text-decoration: none;
+}
+
+.footer {
+  background-color: #163a43;
+  padding: 60px 0 30px;
+  color: #ffffff;
+
+  margin-top: 100px;
+}
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.footer h2 {
+  font-size: 22px;
+  font-weight: 700;
+}
+.link-footer {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+}
+.link-footer-tel {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+}
+.container-footer {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.nav-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.con-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.footer-img-messeg {
+  display: flex;
+  gap: 15px;
+}
+.container-top-footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+}
+.container-botton-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+  padding-top: 25px;
+}
+.footer-logoimg {
+  width: 220px;
+}
+.error-name,
+.error-phone {
+  color: #d64545;
+  font-size: 14px;
+  font-weight: 500;
+}
+.form-success {
+  color: #007c83;
+  font-size: 16px;
+  font-weight: 600;
+}
+.burger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.price,
+.uslugi,
+.vibor,
+.about,
+.work,
+.primer,
+.otziv,
+.faq,
+.contact,
+.container-footer {
+  width: calc(100% - 64px);
+}
+.btn-price,
+.contact-btn {
+  align-items: center;
+  line-height: 1.2;
+}
+
+@media (max-width: 1300px) {
+  .logo-img {
+    width: 170px;
+  }
+  
+  .header {
+    padding: 20px 32px;
+  }
+  .link-container {
+    gap: 15px;
+  }
+  .icon-img {
+    width: 26px;
+  }
+  .textzell,
+  .textzel {
+    font-size: 52px;
+    line-height: 1.15;
+  }
+  .price {
+    gap: 40px;
+    align-items: center;
+  }
+  .text-header > p {
+    display: none;
+  }
+  .link-header {
+    font-size: 14px;
+  }
+
+  .text-header {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .logo-img {
+    width: 170px;
+  }
+  .header {
+    padding: 20px 32px;
+  }
+  .link-container {
+    gap: 14px;
+  }
+  .icon-img {
+    width: 26px;
+  }
+  .textzell,
+  .textzel {
+    font-size: 44px;
+    line-height: 1.15;
+  }
+  .price {
+    padding-top: 70px;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .textzell {
+    font-size: 36px;
+  }
+  .price {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 50px;
+  }
+  .textzel,
+  .textzell {
+    font-size: 36px;
+  }
+  .cont-text2 {
+    font-size: 18px;
+  }
+  .services-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .vibor-card:nth-child(even) {
+    border-right: none;
+  }
+  .vibor-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+  .about {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px;
+  }
+  .about-text {
+    font-size: 18px;
+  }
+  .about-zaglav {
+    font-size: 32px;
+  }
+  .about-prav {
+    gap: 16px;
+  }
+  .footer h2 {
+    font-size: 20px;
+  }
+  .link-footer-tel {
+    font-size: 17px;
+  }
+  .container-botton-footer {
+    font-size: 14px;
+  }
+  .footer-logoimg {
+    width: 160px;
+  }
+  .container-top-footer {
+    gap: 24px;
+  }
+  .price {
+    padding-top: 60px;
+  }
+  .uslugi {
+    padding-top: 60px;
+  }
+  .vibor {
+    padding-top: 60px;
+  }
+  .about {
+    margin-top: 60px;
+  }
+  .work {
+    padding-top: 60px;
+  }
+  .primer {
+    padding-top: 60px;
+  }
+  .otziv {
+    padding-top: 60px;
+  }
+  .faq {
+    padding-top: 60px;
+  }
+  .contact {
+    margin: 60px auto 0;
+  }
+  .footer {
+    margin-top: 60px;
+  }
+  .header {
+    position: relative;
+  }
+  .link-container {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    opacity: 0;
+    background-color: #c9eff0;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    border-bottom-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+    z-index: 100;
+    transform: translateY(-15px);
+    transition: 0.3s ease;
+    visibility: hidden;
+  }
+  .link-container.active {
+    display: flex;
+    opacity: 1;
+    transform: translateY(0);
+    visibility: visible;
+  }
+
+  .burger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .burger.active span:nth-child(2) {
+    opacity: 0;
+  }
+  .burger.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+  .burger.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+  .burger span {
+    transition: 0.3s ease;
+    width: 28px;
+    height: 3px;
+    background-color: #163a43;
+    border-radius: 5px;
+  }
+  .header {
+    justify-content: space-between;
+    position: relative;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo-img {
+    width: 150px;
+  }
+  .header {
+    padding: 16px;
+  }
+  .text-header {
+    display: none;
+  }
+  .price,
+  .uslugi,
+  .vibor,
+  .about,
+  .work,
+  .primer,
+  .otziv,
+  .faq,
+  .contact,
+  .container-footer {
+    width: calc(100% - 32px);
+  }
+  .container-otziv-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .otziv-card {
+    padding: 20px;
+  }
+  .otziv-name {
+    font-size: 18px;
+  }
+  .text-otziva {
+    font-size: 16px;
+  }
+  .contact-container {
+    grid-template-columns: 1fr;
+    padding: 24px;
+    gap: 24px;
+  }
+  .contact-lev {
+    border-right: none;
+  }
+  .text-contactlevh2 {
+    font-size: 30px;
+  }
+  .text-contactlevp {
+    font-size: 16px;
+  }
+  .icon-img {
+    width: 20px;
+  }
+  .con-footer {
+    font-size: 16px;
+  }
+  .container-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .container-top-footer .logo {
+    grid-column: 1/-1;
+    padding-bottom: 25px;
+  }
+  .container-top-footer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+
+    justify-content: center;
+    gap: 20px;
+  }
+  .link-footer {
+    font-size: 12px;
+  }
+  .container-botton-footer {
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .container-botton-footer p {
+    font-size: 12px;
+  }
+
+  .img-vibor {
+    width: 44px;
+  }
+  .work-cont {
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .krug-con::after {
+    display: none;
+  }
+  .container-photo {
+    display: flex;
+    flex-direction: column;
+  }
+  .badge {
+    font-size: 12px;
+  }
+  .faq-container {
+    gap: 10px;
+  }
+  .textzell,
+  .textzel {
+    font-size: 32px;
+  }
+  .uslugi-zag h2 {
+    font-size: 28px;
+  }
+  .vibor-zaglav {
+    font-size: 28px;
+  }
+  .about-zaglav {
+    font-size: 28px;
+  }
+  .work-zaglav h2 {
+    font-size: 28px;
+  }
+  .primer-zaglav h2 {
+    font-size: 28px;
+  }
+  .otziv-zaglav h2 {
+    font-size: 28px;
+  }
+  .faq-zaglav h2 {
+    font-size: 28px;
+  }
+  .text-contactlevh2 {
+    font-size: 28px;
+  }
+  .s-lev__map-cont {
+    font-size: 14px;
+  }
+  .cont-text2 {
+    font-size: 16px;
+  }
+  .cart-uslugi {
+    font-size: 18px;
+  }
+  .cart-price {
+    font-size: 16px;
+  }
+  .vibor-card {
+    font-size: 16px;
+  }
+  .about-text {
+    font-size: 16px;
+  }
+  .krug {
+    font-size: 28px;
+  }
+  .work-etap {
+    font-size: 18px;
+  }
+  .work-opisanie {
+    font-size: 15px;
+  }
+  .do,
+  .posle {
+    font-size: 14px;
+  }
+  .faq-texth2 {
+    font-size: 18px;
+  }
+  .faq-textp {
+    font-size: 16px;
+  }
+  .con-img-contact p {
+    font-size: 16px;
+  }
+  .btn-price,
+  .contact-btn {
+    font-size: 16px;
+  }
+  .input-contact {
+    font-size: 16px;
+  }
+  .footer h2 {
+    font-size: 18px;
+  }
+  .link-footer {
+    font-size: 14px;
+  }
+  .link-footer-tel {
+    font-size: 16px;
+  }
+  .con-footer p {
+    font-size: 14px;
+  }
+}
+@media (max-width: 360px) {
+  .logo-img {
+    width: 130px;
+  }
+  .header {
+    padding: 12px 16px;
+  }
+  .price {
+    padding-top: 36px;
+  }
+  .price {
+    gap: 20px;
+  }
+  .textzell,
+  .textzel {
+    font-size: 28px;
+  }
+  .cont-text2 {
+    font-size: 15px;
+  }
+
+  .services-list {
+    gap: 12px;
+  }
+  .cont-card {
+    padding: 10px 8px;
+  }
+  .cart-uslugi {
+    font-size: 15px;
+  }
+  .cart-price {
+    font-size: 14px;
+  }
+  .link-uslugi {
+    width: 32px;
+    height: 32px;
+  }
+  .img-strelka {
+    width: 18px;
+  }
+  .uslugi-zag p {
+    font-size: 12px;
+  }
+
+  .vibor-container {
+    padding: 16px;
+  }
+  .vibor-container {
+    gap: 16px;
+  }
+  .vibor-card {
+    padding: 0 8px;
+  }
+  .vibor-card {
+    font-size: 15px;
+  }
+  .vibor-card {
+    gap: 10px;
+  }
+  .img-vibor {
+    width: 36px;
+  }
+
+  .about {
+    padding: 16px;
+  }
+  .about-text {
+    font-size: 15px;
+  }
+  .krug {
+    width: 72px;
+    height: 72px;
+  }
+  .krug {
+    font-size: 24px;
+  }
+  .work-etap {
+    font-size: 16px;
+  }
+  .work-opisanie {
+    font-size: 14px;
+  }
+  .krug-con {
+    gap: 10px;
+  }
+
+  .primer-zaglav,
+  .otziv-zaglav {
+    gap: 10px;
+  }
+  .primer-zaglav,
+  .otziv-zaglav {
+    flex-wrap: wrap;
+  }
+  .badge {
+    padding: 6px 10px;
+  }
+  .otziv-card {
+    padding: 14px;
+  }
+  .otziv-card-con {
+    gap: 12px;
+  }
+  .otziv-card-icon {
+    width: 44px;
+    height: 44px;
+  }
+  .otziv-name {
+    font-size: 16px;
+  }
+  .text-otziva {
+    font-size: 15px;
+  }
+
+  .faq-textcon {
+    padding: 16px;
+  }
+  .faq-texth2 {
+    font-size: 16px;
+  }
+  .faq-textp {
+    font-size: 15px;
+  }
+  .contact-container {
+    padding: 16px;
+  }
+
+  .input-contact {
+    height: 50px;
+  }
+  .label-checkbox {
+    font-size: 14px;
+  }
+  .textzell,
+  .textzel {
+    font-size: 28px;
+  }
+
+  .vibor-container {
+    padding: 16px;
+  }
+  .vibor-container {
+    gap: 16px;
+  }
+  .vibor-card {
+    padding: 0 8px;
+  }
+  .otziv-card {
+    padding: 14px;
+  }
+  .otziv-zaglav {
+    gap: 10px;
+  }
+  .primer-zaglav {
+    flex-wrap: wrap;
+  }
+  .otziv-zaglav {
+    flex-wrap: wrap;
+  }
+  .contact-container {
+    padding: 16px;
+  }
+  .container-top-footer {
+    grid-template-columns: 1fr;
+  }
+  .faq-zaglav,
+  .otziv-zaglav,
+  .primer-zaglav,
+  .work-zaglav,
+  .about-zaglav,
+  .vibor-zaglav {
+    font-size: 24px;
+  }
+  .price,
+  .uslugi,
+  .vibor,
+  .work,
+  .primer,
+  .otziv,
+  .faq {
+    padding-top: 40px;
+  }
+
+  .about,
+  .contact,
+  .footer {
+    margin-top: 40px;
+  }
+  .uslugi,
+  .vibor,
+  .work-zaglav,
+  .primer-con,
+  .container-otziv {
+    gap: 24px;
+  }
+
+  .faq-container {
+    margin-bottom: 24px;
+  }
+
+  .about-prav,
+  .text-contactlev {
+    gap: 16px;
+  }
+
+  .cont-zvezdi {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .zvezdi {
+    font-size: 16px;
+    line-height: 1;
+  }
+
+  .name-otziva-uslugi {
+    font-size: 13px;
+    text-align: left;
+  }
+
+  .otziv-card-icon {
+    flex-shrink: 0;
+  }
+  .cart-price {
+    white-space: nowrap;
+  }
+
+  .link-uslugi {
+    flex-shrink: 0;
+  }
+  .cont-card {
+    display: flex;
+    gap: 5px;
+  }
+}
